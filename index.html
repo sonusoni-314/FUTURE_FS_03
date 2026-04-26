@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Velvet Cup Cafe - artisan coffee, fresh bakes, and cozy community vibes in the heart of the city."
+  />
+  <title>Velvet Cup Cafe | Local Cafe Website Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Velvet Cup Cafe home">
+        <span class="brand-mark">VC</span>
+        <span class="brand-text">Velvet Cup Cafe</span>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy fade-in-up">
+          <p class="eyebrow">Neighborhood Favorite Since 2018</p>
+          <h1>Small Cafe. Big Flavor. Real Community.</h1>
+          <p>
+            From slow-brewed single-origin coffee to warm pastries baked every morning,
+            Velvet Cup Cafe is where your daily ritual feels special.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">Explore Menu</a>
+            <a class="btn btn-ghost" href="#contact">Visit Us Today</a>
+          </div>
+          <ul class="quick-facts" aria-label="Quick business facts">
+            <li><strong>4.8/5</strong> local rating</li>
+            <li><strong>7 AM - 9 PM</strong> every day</li>
+            <li><strong>Free Wi-Fi</strong> and work-friendly seating</li>
+          </ul>
+        </div>
+
+        <div class="hero-card fade-in-up delay-1">
+          <h2>Today at Velvet Cup</h2>
+          <div class="hero-card-grid">
+            <article>
+              <p class="card-label">Signature</p>
+              <h3>Honey Cinnamon Latte</h3>
+              <p>Silky espresso, steamed milk, and a touch of local honey.</p>
+            </article>
+            <article>
+              <p class="card-label">Fresh Bake</p>
+              <h3>Almond Butter Croissant</h3>
+              <p>Flaky, buttery, and baked in-house every morning at 6:30 AM.</p>
+            </article>
+            <article>
+              <p class="card-label">Lunch Pick</p>
+              <h3>Roasted Veg Panini</h3>
+              <p>Toasted sourdough with pesto, mozzarella, and roasted peppers.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="hero-shape" aria-hidden="true"></div>
+    </section>
+
+    <section class="value-strip">
+      <div class="container value-grid reveal">
+        <article>
+          <h3>Look More Professional</h3>
+          <p>A polished website gives first-time visitors confidence before they walk in.</p>
+        </article>
+        <article>
+          <h3>Attract New Customers</h3>
+          <p>People nearby can quickly find your menu, timings, and location.</p>
+        </article>
+        <article>
+          <h3>Build Trust</h3>
+          <p>Clear photos, reviews, and contact details make the business feel reliable.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Menu Highlights</p>
+          <h2>Simple, Fresh, and Crafted Daily</h2>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card reveal">
+            <h3>Coffee & Espresso</h3>
+            <ul>
+              <li><span>Cappuccino</span><span>$4.20</span></li>
+              <li><span>Flat White</span><span>$4.50</span></li>
+              <li><span>Vanilla Cold Brew</span><span>$4.80</span></li>
+              <li><span>Mocha</span><span>$4.90</span></li>
+            </ul>
+          </article>
+
+          <article class="menu-card reveal">
+            <h3>Bakes & Desserts</h3>
+            <ul>
+              <li><span>Butter Croissant</span><span>$3.50</span></li>
+              <li><span>Blueberry Muffin</span><span>$3.20</span></li>
+              <li><span>Banana Bread Slice</span><span>$3.80</span></li>
+              <li><span>Chocolate Tart</span><span>$4.30</span></li>
+            </ul>
+          </article>
+
+          <article class="menu-card reveal">
+            <h3>All-Day Bites</h3>
+            <ul>
+              <li><span>Avocado Toast</span><span>$7.90</span></li>
+              <li><span>Paneer Wrap</span><span>$8.20</span></li>
+              <li><span>Garden Salad Bowl</span><span>$7.60</span></li>
+              <li><span>Soup of the Day</span><span>$5.10</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">About The Cafe</p>
+          <h2>A Warm Place for Work, Catch-Ups, and Slow Mornings</h2>
+          <p>
+            Velvet Cup Cafe started as a small neighborhood counter and grew into a
+            local hangout. We source beans from regional farms, support local bakers,
+            and keep the atmosphere calm and friendly.
+          </p>
+          <p>
+            Whether you are grabbing a quick latte or spending hours with your laptop,
+            we want every visit to feel easy and comfortable.
+          </p>
+        </div>
+
+        <div class="about-features reveal delay-1">
+          <article>
+            <h3>Comfort Seating</h3>
+            <p>Cozy corners, window spots, and workspace tables with charging points.</p>
+          </article>
+          <article>
+            <h3>Fast Service</h3>
+            <p>Quick order-to-table flow during office rush hours and weekends.</p>
+          </article>
+          <article>
+            <h3>Community Events</h3>
+            <p>Open-mic evenings and coffee workshops every second Saturday.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Customer Reviews</p>
+          <h2>What People Say</h2>
+        </div>
+
+        <div class="review-grid">
+          <blockquote class="review-card reveal">
+            <p>
+              "The vibe is perfect, coffee is consistent, and the staff remembers your
+              order. Best cafe in the area."
+            </p>
+            <cite>- Ananya S.</cite>
+          </blockquote>
+
+          <blockquote class="review-card reveal delay-1">
+            <p>
+              "I discovered them online while searching nearby cafes. The website had
+              everything I needed in 30 seconds."
+            </p>
+            <cite>- Rohan M.</cite>
+          </blockquote>
+
+          <blockquote class="review-card reveal delay-2">
+            <p>
+              "Great for remote work, fast Wi-Fi, and calm ambience. Their cold brew is
+              excellent."
+            </p>
+            <cite>- Priya T.</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pitch-section">
+      <div class="container pitch-grid reveal">
+        <div>
+          <p class="eyebrow">Project Pitch</p>
+          <h2>How This Website Helps the Business Grow</h2>
+        </div>
+        <ul>
+          <li>Customers can see menu, timing, and location instantly.</li>
+          <li>Professional design creates trust before first visit.</li>
+          <li>Mobile-first layout captures walk-in and nearby search traffic.</li>
+          <li>Clear call-to-action drives more in-store visits and inquiries.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Contact & Location</p>
+          <h2>Visit Velvet Cup Cafe</h2>
+          <p>
+            24 Green Avenue, Downtown, City Center<br />
+            Phone: +1 (555) 126-9082<br />
+            Email: hello@velvetcupcafe.com
+          </p>
+          <p>
+            Open Daily: 7:00 AM - 9:00 PM
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://maps.google.com" target="_blank" rel="noreferrer">Open in Maps</a>
+            <a class="btn btn-ghost" href="tel:+15551269082">Call Now</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal delay-1" aria-label="Contact form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="Your phone number" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-note">Demo form. Connect to WhatsApp or email service if needed.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Velvet Cup Cafe. Built as a local business website demo project.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
